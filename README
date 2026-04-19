@@ -3,6 +3,16 @@
 A Django REST API that recommends books using Retrieval-Augmented Generation (RAG).
 
 ---
+## 📸 Screenshots
+
+### API Request
+![Request](Screenshot/request.png)
+
+### API Response
+![Response](Screenshot/response.png)
+
+### Books Endpoint
+![Books](Screenshot/books.png)
 
 ## 🚀 Features
 
