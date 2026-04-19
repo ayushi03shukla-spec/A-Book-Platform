@@ -1,0 +1,92 @@
+# 📚 Book Platform API (RAG-powered)
+
+A Django REST API that recommends books using Retrieval-Augmented Generation (RAG).
+
+---
+
+## 🚀 Features
+
+* 📖 Add and fetch books
+* 🔍 Semantic search using embeddings
+* 🤖 AI-powered book recommendations
+* ⚡ Fast retrieval using ChromaDB
+
+---
+
+## 🛠️ Tech Stack
+
+* Django + Django REST Framework
+* Sentence Transformers (`all-MiniLM-L6-v2`)
+* ChromaDB (Vector Database)
+* Python
+
+---
+
+## ⚙️ Setup Instructions
+
+```bash
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+
+---
+
+## 📡 API Endpoints
+
+### 🔹 Get all books
+
+GET `/api/books/`
+
+### 🔹 Get single book
+
+GET `/api/books/<id>/`
+
+### 🔹 Add book
+
+POST `/api/books/add/`
+
+### 🔹 Ask AI (RAG)
+
+POST `/api/ask/`
+
+#### Example Request:
+
+```json
+{
+  "question": "Suggest books about habits"
+}
+```
+
+#### Example Response:
+
+```json
+{
+  "question": "...",
+  "answer": "Based on your interest, you might like..."
+}
+```
+
+---
+
+## 🧠 How It Works (RAG Flow)
+
+1. Books stored in database
+2. Converted into embeddings
+3. Stored in ChromaDB
+4. Query → similarity search
+5. Relevant books → returned as answer
+
+---
+
+## 📌 Future Improvements
+
+* Add frontend UI
+* Improve recommendation quality
+* Add OpenAI integration for better responses
+
+---
+
+## 👩‍💻 Author
+
+Ayushi Shukla
